@@ -1,0 +1,27 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   Weapon.hpp                                         :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: taewonki <taewonki@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/11/23 16:33:27 by taewonki          #+#    #+#             */
+/*   Updated: 2025/11/23 16:57:05 by taewonki         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#ifndef WEAPON_HPP
+# define WEAPON_HPP
+
+# include <string.h>
+# include <iostream>
+
+class Weapon
+{
+	private:
+		std::string type;
+	public:
+		std::string	getType() const;
+		void	setType(std::string type);
+};
+#endif
