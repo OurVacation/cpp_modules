@@ -6,7 +6,7 @@
 /*   By: taewonki <taewonki@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/23 16:45:03 by taewonki          #+#    #+#             */
-/*   Updated: 2025/11/23 17:23:24 by taewonki         ###   ########.fr       */
+/*   Updated: 2025/11/24 16:38:30 by taewonki         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,13 +20,17 @@ class HumanB
 {
 private:
 		std::string name;
-		Weapon& arm;
+		Weapon* arm;
 
 public:
 		//generator && destroyer
-		HumanA(const std::string& name, Weapon& weapon);
-		~HumanA();
+		HumanB(const std::string name);
+		~HumanB();
 
+		void	setWeapon(Weapon& weapon);
+
+		std::string	getWeapon(void) const;
+		std::string	getName(void) const;
 		//attack
 		void	attack() const;
 };

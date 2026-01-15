@@ -6,7 +6,7 @@
 /*   By: taewonki <taewonki@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/23 16:44:28 by taewonki          #+#    #+#             */
-/*   Updated: 2025/11/23 16:57:02 by taewonki         ###   ########.fr       */
+/*   Updated: 2025/11/24 16:47:26 by taewonki         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,14 +19,18 @@ class HumanA
 {
 	private:
 		std::string name;
-		Weapon arm;
+		Weapon& arm;
+
 	public:
-		HumanA(const std::string name,const Weapon weapon);
+		HumanA(const std::string name, Weapon& weapon);
 		~HumanA();
-		void	setWeapon(Weapon weapon);
+
+		void	setWeapon(Weapon& weapon);
 		void	setName(std::string name);
+
 		std::string	getWeapon(void);
 		std::string	getName(void);
+
 		void	attack();
 };
 #endif
